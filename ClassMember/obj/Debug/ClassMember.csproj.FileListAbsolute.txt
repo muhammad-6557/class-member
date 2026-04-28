@@ -1,0 +1,8 @@
+D:\25.11.6557\ClassMember\ClassMember\bin\Debug\ClassMember.exe.config
+D:\25.11.6557\ClassMember\ClassMember\bin\Debug\ClassMember.exe
+D:\25.11.6557\ClassMember\ClassMember\bin\Debug\ClassMember.pdb
+D:\25.11.6557\ClassMember\ClassMember\obj\Debug\ClassMember.csproj.AssemblyReference.cache
+D:\25.11.6557\ClassMember\ClassMember\obj\Debug\ClassMember.csproj.SuggestedBindingRedirects.cache
+D:\25.11.6557\ClassMember\ClassMember\obj\Debug\ClassMember.csproj.CoreCompileInputs.cache
+D:\25.11.6557\ClassMember\ClassMember\obj\Debug\ClassMember.exe
+D:\25.11.6557\ClassMember\ClassMember\obj\Debug\ClassMember.pdb
